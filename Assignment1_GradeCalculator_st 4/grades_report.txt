@@ -1,0 +1,13 @@
+Student: Alex Johnson
+Course: My Course
+
+Category Results:
+  Projects (50%): average = 94.50
+  Quizzes (20%): average = 81.25
+  Exams (30%): average = 88.00
+
+Overall numeric average: 89.90
+Base letter grade: B
+Final letter grade: B+
+Default configuration used: No
+Programmer: William Binder
